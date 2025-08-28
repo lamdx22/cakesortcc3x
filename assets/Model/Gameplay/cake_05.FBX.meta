@@ -1,0 +1,146 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67",
+  "files": [],
+  "subMetas": {
+    "0f3f1": {
+      "importer": "gltf-mesh",
+      "uuid": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@0f3f1",
+      "displayName": "",
+      "id": "0f3f1",
+      "name": "cake_05.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 317
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a7257": {
+      "importer": "gltf-embeded-image",
+      "uuid": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@a7257",
+      "displayName": "",
+      "id": "a7257",
+      "name": "Map #3.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "6b9e5": {
+      "importer": "texture",
+      "uuid": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@6b9e5",
+      "displayName": "",
+      "id": "6b9e5",
+      "name": "Map #3.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@a7257"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbd6f": {
+      "importer": "gltf-material",
+      "uuid": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@cbd6f",
+      "displayName": "",
+      "id": "cbd6f",
+      "name": "cake_05.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9dab8": {
+      "importer": "gltf-scene",
+      "uuid": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@9dab8",
+      "displayName": "",
+      "id": "9dab8",
+      "name": "cake_05.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #3",
+        "uri": "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@a7257"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@0f3f1"
+      ],
+      "skeletons": [],
+      "textures": [
+        "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@6b9e5"
+      ],
+      "materials": [
+        "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@cbd6f"
+      ],
+      "scenes": [
+        "1dbba99c-3fbd-48c9-b4c9-383ca7cbdf67@9dab8"
+      ]
+    }
+  }
+}

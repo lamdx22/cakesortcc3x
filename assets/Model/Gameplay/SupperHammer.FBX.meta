@@ -1,0 +1,146 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "31f22e4b-670c-452f-91ad-f20da0b1e1ae",
+  "files": [],
+  "subMetas": {
+    "b5d2c": {
+      "importer": "gltf-mesh",
+      "uuid": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@b5d2c",
+      "displayName": "",
+      "id": "b5d2c",
+      "name": "Object023.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 976
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1fda3": {
+      "importer": "gltf-embeded-image",
+      "uuid": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@1fda3",
+      "displayName": "",
+      "id": "1fda3",
+      "name": "Map #10.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": true,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "0edaf": {
+      "importer": "texture",
+      "uuid": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@0edaf",
+      "displayName": "",
+      "id": "0edaf",
+      "name": "Map #10.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@1fda3"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "db405": {
+      "importer": "gltf-material",
+      "uuid": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@db405",
+      "displayName": "",
+      "id": "db405",
+      "name": "Material #43.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "239f1": {
+      "importer": "gltf-scene",
+      "uuid": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@239f1",
+      "displayName": "",
+      "id": "239f1",
+      "name": "SupperHammer.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "Map #10",
+        "uri": "31f22e4b-670c-452f-91ad-f20da0b1e1ae@1fda3"
+      }
+    ],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "31f22e4b-670c-452f-91ad-f20da0b1e1ae@b5d2c"
+      ],
+      "skeletons": [],
+      "textures": [
+        "31f22e4b-670c-452f-91ad-f20da0b1e1ae@0edaf"
+      ],
+      "materials": [
+        "31f22e4b-670c-452f-91ad-f20da0b1e1ae@db405"
+      ],
+      "scenes": [
+        "31f22e4b-670c-452f-91ad-f20da0b1e1ae@239f1"
+      ]
+    }
+  }
+}
